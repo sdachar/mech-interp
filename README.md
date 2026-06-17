@@ -1,1 +1,106 @@
-# mech-interp
+# Mechanistic Interpretability Textbook 🧠🔍
+
+![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
+![Format](https://img.shields.io/badge/Formats-Textbook%20%7C%20Notebooks%20%7C%20Cheatsheets-purple)
+![Focus](https://img.shields.io/badge/Focus-Mechanistic%20Interpretability-orange)
+![Colab](https://img.shields.io/badge/Run%20in-Colab-yellow)
+
+Welcome! This repository is a hands-on textbook for **mechanistic interpretability**: the study of how neural networks compute, represented in human-understandable pieces like features, heads, circuits, and algorithms. The big goal is not just to measure what models do from the outside, but to understand **how they do it from the inside**—so we can debug failures, build better scientific models of intelligence, and develop safer, more reliable AI systems.
+
+If you want to go from "I know transformers at a high level" to "I can inspect a model, trace a behavior, and reason about circuits," this repo is designed to be your guided path.
+
+## 📚 Learning Path
+
+> **Legend:** 🟢 beginner-friendly · 🟡 intermediate · 🔴 advanced
+
+| # | Topic | Difficulty | Time | Textbook | Notebook | Cheatsheet |
+|---|---|---|---|---|---|---|
+| P1 | Linear Algebra Refresher | 🟢 | 1-2 hrs | [Chapter](00_prerequisites/linear_algebra_refresher.md) | [Notebook](notebooks/00a_linear_algebra_refresher.ipynb) | [Cheatsheet](cheatsheets/00a_linear_algebra.md) |
+| P2 | PyTorch Refresher | 🟢 | 1-2 hrs | — | [Notebook](00_prerequisites/pytorch_refresher.ipynb) | [Cheatsheet](cheatsheets/00b_pytorch.md) |
+| P3 | Transformer Architecture | 🟢 | 2-3 hrs | [Chapter](00_prerequisites/transformer_architecture.md) | [Notebook](notebooks/00c_transformer_architecture.ipynb) | [Cheatsheet](cheatsheets/00c_transformer_architecture.md) |
+| P4 | Probability & Basics | 🟢 | 1-2 hrs | [Chapter](00_prerequisites/probability_and_basics.md) | [Notebook](notebooks/00d_probability_and_basics.ipynb) | [Cheatsheet](cheatsheets/00d_probability_and_basics.md) |
+| 01 | Transformer from Scratch | 🟢 | 3-5 hrs | [Chapter](textbook/01_transformer_from_scratch.md) | [Notebook](notebooks/01_transformer_from_scratch.ipynb) | [Cheatsheet](cheatsheets/01_transformer_from_scratch.md) |
+| 02 | Intro to Mech Interp & TransformerLens | 🟢 | 2-4 hrs | [Chapter](textbook/02_intro_to_mech_interp_and_transformerlens.md) | [Notebook](notebooks/02_transformerlens_and_induction_heads.ipynb) | [Cheatsheet](cheatsheets/02_transformerlens_and_induction_heads.md) |
+| 03 | Linear Probes & Probing | 🟡 | 2-4 hrs | [Chapter](textbook/03_linear_probes_and_probing.md) | [Notebook](notebooks/03_linear_probes.ipynb) | [Cheatsheet](cheatsheets/03_linear_probes.md) |
+| 04 | Function Vectors & Model Steering | 🟡 | 2-4 hrs | [Chapter](textbook/04_function_vectors_and_steering.md) | [Notebook](notebooks/04_function_vectors_and_steering.ipynb) | [Cheatsheet](cheatsheets/04_function_vectors_and_steering.md) |
+| 05 | Superposition & Toy Models | 🟡 | 3-5 hrs | [Chapter](textbook/05_superposition_and_toy_models.md) | [Notebook](notebooks/05_superposition_and_toy_models.ipynb) | [Cheatsheet](cheatsheets/05_superposition_and_toy_models.md) |
+| 06 | Sparse Autoencoders (SAEs) | 🟡 | 3-5 hrs | [Chapter](textbook/06_sparse_autoencoders.md) | [Notebook](notebooks/06_sparse_autoencoders.ipynb) | [Cheatsheet](cheatsheets/06_sparse_autoencoders.md) |
+| 07 | Circuits & Indirect Object Identification (IOI) | 🔴 | 4-6 hrs | [Chapter](textbook/07_circuits_and_ioi.md) | [Notebook](notebooks/07_circuits_and_ioi.ipynb) | [Cheatsheet](cheatsheets/07_circuits_and_ioi.md) |
+| 08 | Attribution & SAE Circuits | 🔴 | 3-5 hrs | [Chapter](textbook/08_attribution_and_sae_circuits.md) | [Notebook](notebooks/08_attribution_and_sae_circuits.ipynb) | [Cheatsheet](cheatsheets/08_attribution_and_sae_circuits.md) |
+| 09a | Balanced Bracket Classifier | 🟡 | 2-3 hrs | [Chapter](textbook/09a_balanced_bracket_classifier.md) | [Notebook](notebooks/09a_balanced_bracket_classifier.ipynb) | [Cheatsheet](cheatsheets/09a_balanced_bracket_classifier.md) |
+| 09b | Grokking & Modular Arithmetic | 🔴 | 3-5 hrs | [Chapter](textbook/09b_grokking_and_modular_arithmetic.md) | [Notebook](notebooks/09b_grokking_and_modular_arithmetic.ipynb) | [Cheatsheet](cheatsheets/09b_grokking_and_modular_arithmetic.md) |
+| 09c | OthelloGPT | 🔴 | 3-5 hrs | [Chapter](textbook/09c_othellogpt.md) | [Notebook](notebooks/09c_othellogpt.ipynb) | [Cheatsheet](cheatsheets/09c_othellogpt.md) |
+| 10 | Activation Oracles & Logit Lens | 🔴 | 3-5 hrs | [Chapter](textbook/10_activation_oracles.md) | [Notebook](notebooks/10_activation_oracles.ipynb) | [Cheatsheet](cheatsheets/10_activation_oracles.md) |
+| 99 | Open Problems & Next Steps | 🔴 | 1-2 hrs | [Chapter](textbook/99_open_problems_and_next_steps.md) | — | — |
+
+## 🧭 How to Use This Repo
+
+This curriculum is designed in **three complementary formats**:
+
+1. **Textbook chapters (`textbook/` and `00_prerequisites/`)** — deeper explanations, derivations, intuition, and historical context.
+2. **Executable notebooks (`notebooks/`)** — hands-on experiments, visualizations, and code you can run step by step.
+3. **Cheatsheets (`cheatsheets/`)** — concise summaries for quick review, interview prep, or reference while coding.
+
+A good workflow is:
+- Read the chapter first for intuition and context.
+- Run the notebook to build real, operational understanding.
+- Revisit the cheatsheet later to compress what you learned.
+
+### Running notebooks locally
+
+```bash
+pip install -r requirements.txt
+jupyter notebook
+```
+
+Then open the notebook you want from the `notebooks/` directory.
+
+### Running notebooks in Colab
+
+You can run any notebook in Google Colab by opening the notebook path via GitHub, for example:
+
+`https://colab.research.google.com/github/shubha-achar/mech-interp/blob/main/notebooks/01_transformer_from_scratch.ipynb`
+
+If you fork the repo, replace `shubha-achar/mech-interp` with your own GitHub path.
+
+## ⚙️ Setup
+
+- **Python:** 3.9+
+- **Install dependencies:**
+
+```bash
+pip install -r requirements.txt
+```
+
+- **GPU note:** Many notebooks will run on CPU, but larger models, sparse autoencoder work, and attribution-heavy experiments are much smoother with a GPU.
+
+## 🧠 Glossary
+
+Looking up a term like *induction head*, *superposition*, or *activation patching*?
+
+➡️ See the full glossary here: [GLOSSARY.md](GLOSSARY.md)
+
+## 🙌 References & Credits
+
+This repository draws inspiration from and builds on outstanding educational and research work in mechanistic interpretability and adjacent ML pedagogy:
+
+- **ARENA 3.0** by **Callum McDougall** for its rigorous, hands-on curriculum style.
+- **Neel Nanda** for **TransformerLens** and the **Comprehensive Mechanistic Interpretability Explainer**, which shaped much of the terminology and framing used across the field.
+- **Anthropic** for the **Transformer Circuits** thread and related circuit-level interpretability research.
+- **Jay Alammar** for accessible visual intuition in *The Illustrated Transformer*.
+- **Daniel Bourke** for the clear, practical ML bootcamp teaching style.
+- **3Blue1Brown** for the emphasis on building mathematical intuition visually and conceptually.
+
+## 🚀 Big Picture
+
+Mechanistic interpretability is still young. We do not yet have a complete science of how large models represent knowledge, compose algorithms, or generalize across tasks. But by learning to read models as systems of features, heads, and circuits, we move closer to a future where neural networks are not just powerful—but understandable.
+
+## 🤝 Contributing
+
+Found a typo? Have a better explanation? Want to add an exercise? Contributions are welcome!
+
+- Open an issue describing the change.
+- Fork the repo, create a branch, make your change, and open a pull request.
+- For large additions (new chapters, new notebooks), please open an issue first to discuss.
+
+Please keep the three-format structure in sync: if you update a textbook chapter, update the matching cheatsheet summary too.
