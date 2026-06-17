@@ -29,7 +29,7 @@ If you want to go from "I know transformers at a high level" to "I can inspect a
 | 08 | Attribution & SAE Circuits | 🔴 | 3-5 hrs | [Chapter](textbook/08_attribution_and_sae_circuits.md) | [Notebook](notebooks/08_attribution_and_sae_circuits.ipynb) | [Cheatsheet](cheatsheets/08_attribution_and_sae_circuits.md) |
 | 09a | Balanced Bracket Classifier | 🟡 | 2-3 hrs | [Chapter](textbook/09a_balanced_bracket_classifier.md) | [Notebook](notebooks/09a_balanced_bracket_classifier.ipynb) | [Cheatsheet](cheatsheets/09a_balanced_bracket_classifier.md) |
 | 09b | Grokking & Modular Arithmetic | 🔴 | 3-5 hrs | [Chapter](textbook/09b_grokking_and_modular_arithmetic.md) | [Notebook](notebooks/09b_grokking_and_modular_arithmetic.ipynb) | [Cheatsheet](cheatsheets/09b_grokking_and_modular_arithmetic.md) |
-| 09c | OthelloGPT | 🔴 | 3-5 hrs | [Chapter](textbook/09c_othellogpt.md) | [Notebook](notebooks/09c_othellogpt.ipynb) | [Cheatsheet](cheatsheets/09c_othellogpt.md) |
+| 09c | OthelloGPT | 🔴 | 3-5 hrs | [Chapter](textbook/09c_othello_gpt.md) | [Notebook](notebooks/09c_othello_gpt.ipynb) | [Cheatsheet](cheatsheets/09c_othello_gpt.md) |
 | 10 | Activation Oracles & Logit Lens | 🔴 | 3-5 hrs | [Chapter](textbook/10_activation_oracles.md) | [Notebook](notebooks/10_activation_oracles.ipynb) | [Cheatsheet](cheatsheets/10_activation_oracles.md) |
 | 99 | Open Problems & Next Steps | 🔴 | 1-2 hrs | [Chapter](textbook/99_open_problems_and_next_steps.md) | — | — |
 
