@@ -1,0 +1,38 @@
+# Core deep learning
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Mechanistic interpretability tooling
+transformer_lens>=1.14.0
+sae_lens>=3.0.0
+nnsight>=0.3.0
+
+# Tensor / array utilities
+einops>=0.6.1
+numpy>=1.24.0
+
+# Type-checking for tensor shapes
+jaxtyping>=0.2.20
+beartype>=0.16.0
+
+# Datasets & tokenizers
+datasets>=2.14.0
+tokenizers>=0.13.0
+transformers>=4.30.0
+
+# Visualisation
+matplotlib>=3.7.0
+plotly>=5.15.0
+
+# Data handling
+pandas>=2.0.0
+scikit-learn>=1.3.0
+
+# Progress & utilities
+tqdm>=4.65.0
+ipykernel>=6.23.0
+ipywidgets>=8.0.0
+
+# Notebook tooling
+jupyter>=1.0.0
+notebook>=7.0.0
