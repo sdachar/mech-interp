@@ -1,0 +1,53 @@
+{
+  "$comment": "Interp repo settings. Personal overrides -> .claude/settings.local.json (gitignored).",
+
+  "permissions": {
+    "defaultMode": "acceptEdits",
+
+    "allow": [
+      "Bash(python:*)",
+      "Bash(python -m pytest:*)",
+      "Bash(pip install:*)",
+      "Bash(jupyter nbconvert:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git add:*)",
+      "Bash(git log:*)",
+      "Bash(ls:*)",
+      "Bash(cat:*)",
+      "Bash(rg:*)",
+      "Bash(mkdir:*)",
+      "Bash(date:*)",
+      "Read(./**)",
+      "WebSearch",
+      "WebFetch"
+    ],
+
+    "ask": [
+      "Bash(git push:*)",
+      "Bash(git commit:*)"
+    ],
+
+    "deny": [
+      "Bash(rm -rf:*)",
+      "Bash(sudo:*)",
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./**/*.pem)",
+      "Read(./**/secrets/**)",
+      "Read(./**/*hf_token*)",
+      "Read(./**/*credentials*)"
+    ]
+  },
+
+  "hooks": {
+    "SessionEnd": [
+      { "hooks": [ { "type": "command", "command": "python \"C:\\Users\\shubha.achar\\personal\\mech-interp\\research-loop\\tools\\dump-session.py\"" } ] }
+    ],
+    "PreCompact": [
+      { "hooks": [ { "type": "command", "command": "python \"C:\\Users\\shubha.achar\\personal\\mech-interp\\research-loop\\tools\\dump-session.py\"" } ] }
+    ]
+  },
+
+  "$note": "No auto-format hook here — interp code is often throwaway notebook cells; formatting churn isn't worth it. Add one if you keep a real package."
+}

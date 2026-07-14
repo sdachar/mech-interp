@@ -1,0 +1,19 @@
+{
+  "$comment": "Interp repo MCP servers. Keep short — each loaded server taxes every turn. Context7 gives version-accurate TransformerLens/nnsight docs so Claude doesn't hallucinate the API. No browser server needed for interp.",
+
+  "mcpServers": {
+    "context7": {
+      "$note": "Up-to-date library docs (TransformerLens, nnsight, SAELens, HF). Very useful during /research-brainstorm and /implement so hook names and APIs are correct.",
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp"]
+    }
+  },
+
+  "$optional_servers_to_add_when_needed": {
+    "arxiv": {
+      "$note": "If you want structured arXiv search as a tool rather than via web_search, add an arXiv MCP server here. Otherwise the built-in WebSearch/WebFetch already cover novelty/paper scouting.",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-arxiv"]
+    }
+  }
+}

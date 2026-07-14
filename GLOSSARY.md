@@ -10,7 +10,7 @@ This glossary is a practical reference for the key ideas, objects, and tools tha
 Ablation means deliberately removing or replacing part of a model's computation to see what changes. Common versions include **zero ablation** (set an activation to 0), **mean ablation** (replace it with an average activation), and **activation patching** (replace it with a clean reference activation); together, these help test whether a component is causally important. *See also:* **Activation Patching**, **Circuit**, **Path Patching**.
 
 **Activation Addition / Steering Vector**  
-Activation addition is the technique of adding a direction \(v\) to an internal activation \(h\), often as \(h' = h + c v\), to steer model behavior. When \(v\) captures a behavior such as sentiment, honesty, or refusal, it is often called a **steering vector**. *See also:* **Function Vector**, **Residual Stream**.
+Activation addition is the technique of adding a direction $v$ to an internal activation $h$, often as $h' = h + c v$, to steer model behavior. When $v$ captures a behavior such as sentiment, honesty, or refusal, it is often called a **steering vector**. *See also:* **Function Vector**, **Residual Stream**.
 
 **Activation Patching**  
 Activation patching runs a model on a corrupted prompt, then swaps in one activation from a clean prompt to see whether the correct behavior returns. It is one of the most useful causal tools in mech interp because it localizes *where* a computation matters, not just where correlations appear. *See also:* **Ablation**, **Hook Point**, **Path Patching**.
@@ -19,10 +19,10 @@ Activation patching runs a model on a corrupted prompt, then swaps in one activa
 An attention head is one parallel sub-computation inside multi-head attention, with its own query, key, value, and output matrices. Heads often specialize into recurring behaviors such as copying, induction, name moving, or inhibition. *See also:* **Multi-Head Attention**, **Attention Pattern**, **OV Circuit / OV Matrix**.
 
 **Attention Pattern**  
-The attention pattern is the distribution of how much each destination token attends to each source token. In matrix form it is typically \(A = \operatorname{softmax}(QK^T / \sqrt{d_{head}})\). *See also:* **Attention Score**, **Softmax**, **QK Circuit / QK Matrix**.
+The attention pattern is the distribution of how much each destination token attends to each source token. In matrix form it is typically $A = \operatorname{softmax}(QK^T / \sqrt{d_{head}})$. *See also:* **Attention Score**, **Softmax**, **QK Circuit / QK Matrix**.
 
 **Attention Score**  
-An attention score is the pre-softmax compatibility between a query and a key, usually \(s_{i,j} = q_i \cdot k_j / \sqrt{d_{head}}\). Higher scores make one token more likely to attend to another after the softmax step. *See also:* **Attention Pattern**, **Softmax**.
+An attention score is the pre-softmax compatibility between a query and a key, usually $s_{i,j} = q_i \cdot k_j / \sqrt{d_{head}}$. Higher scores make one token more likely to attend to another after the softmax step. *See also:* **Attention Pattern**, **Softmax**.
 
 ## B
 
@@ -46,12 +46,12 @@ A dead feature is a learned feature—often an SAE latent—that almost never ac
 Dictionary learning is the problem of learning a set of basis vectors, or a dictionary, that can reconstruct data using only a few active components at a time. In mech interp, SAEs are a popular dictionary-learning method for turning dense activations into sparse, more interpretable features. *See also:* **Sparse Autoencoder (SAE)**, **Feature**, **Basis Direction**.
 
 **Direct Logit Attribution (DLA)**  
-Direct logit attribution estimates how much a component contributes to a final token prediction by projecting its output onto the unembedding direction for that token. If \(r\) is a residual contribution and \(W_U\) is the unembedding matrix, then a token's contribution is often read from \(r W_U\). *See also:* **Logits**, **Embedding / Unembedding**, **Residual Stream**.
+Direct logit attribution estimates how much a component contributes to a final token prediction by projecting its output onto the unembedding direction for that token. If $r$ is a residual contribution and $W_U$ is the unembedding matrix, then a token's contribution is often read from $r W_U$. *See also:* **Logits**, **Embedding / Unembedding**, **Residual Stream**.
 
 ## E
 
 **Embedding / Unembedding**  
-The embedding maps a token ID into a vector in residual-stream space, often written as selecting a row from \(W_E\). The unembedding maps the final residual state back to logits, often via \(z = r W_U\), making these matrices the entry and exit points of token information. *See also:* **Token**, **Logits**, **Residual Stream**.
+The embedding maps a token ID into a vector in residual-stream space, often written as selecting a row from $W_E$. The unembedding maps the final residual state back to logits, often via $z = r W_U$, making these matrices the entry and exit points of token information. *See also:* **Token**, **Logits**, **Residual Stream**.
 
 ## F
 
@@ -97,10 +97,10 @@ These describe three ways one head can influence another: by writing information
 ## L
 
 **Layer Normalization (LayerNorm)**  
-LayerNorm rescales and recenters activations, often as \(\operatorname{LN}(x) = \gamma \frac{x - \mu}{\sigma} + \beta\). It stabilizes training, but in interpretability it also matters because it can change the effective contribution of directions and complicate simple linear stories. *See also:* **Residual Stream**, **Logit Lens**.
+LayerNorm rescales and recenters activations, often as $\operatorname{LN}(x) = \gamma \frac{x - \mu}{\sigma} + \beta$. It stabilizes training, but in interpretability it also matters because it can change the effective contribution of directions and complicate simple linear stories. *See also:* **Residual Stream**, **Logit Lens**.
 
 **Linear Probe**  
-A linear probe is a simple linear model, often \(\hat{y} = Wx + b\), trained on frozen activations to test what information is linearly decodable from them. Probes reveal representational content, though not necessarily whether the model *uses* that information causally. *See also:* **Feature**, **Ablation**.
+A linear probe is a simple linear model, often $\hat{y} = Wx + b$, trained on frozen activations to test what information is linearly decodable from them. Probes reveal representational content, though not necessarily whether the model *uses* that information causally. *See also:* **Feature**, **Ablation**.
 
 **Logit Lens**  
 The logit lens projects intermediate residual-stream states through the final unembedding matrix to see what token predictions are already forming before the network finishes computing. It is a fast diagnostic, though later layers and LayerNorm can still change the story. *See also:* **Logits**, **Embedding / Unembedding**, **Residual Stream**.
@@ -139,7 +139,7 @@ A neuron is a single scalar activation in an MLP layer after the input projectio
 OthelloGPT is a model trained on Othello move sequences that became a famous case study for world models in small transformers. Researchers showed that internal activations linearly encode board-state information the model was never directly supervised to output. *See also:* **World Model (in OthelloGPT context)**, **Linear Probe**.
 
 **OV Circuit / OV Matrix**  
-The OV matrix summarizes how an attention head transforms source-token information before writing it back to the residual stream, typically via the value and output matrices, often written roughly as \(W_{OV} = W_V W_O\). It is especially useful for understanding what a head copies, suppresses, or writes. *See also:* **Attention Head**, **Name Mover Head**.
+The OV matrix summarizes how an attention head transforms source-token information before writing it back to the residual stream, typically via the value and output matrices, often written roughly as $W_{OV} = W_V W_O$. It is especially useful for understanding what a head copies, suppresses, or writes. *See also:* **Attention Head**, **Name Mover Head**.
 
 ## P
 
@@ -158,7 +158,7 @@ A previous-token head is an attention head that attends strongly to the token im
 ## Q
 
 **QK Circuit / QK Matrix**  
-The QK circuit describes how a head decides *where* to attend by comparing queries to keys; it is often summarized by a combined object built from \(W_Q\) and \(W_K\). In practice, researchers use QK analysis to study matching rules such as previous-token, same-token, or positional offsets. *See also:* **Attention Score**, **Attention Pattern**, **OV Circuit / OV Matrix**.
+The QK circuit describes how a head decides *where* to attend by comparing queries to keys; it is often summarized by a combined object built from $W_Q$ and $W_K$. In practice, researchers use QK analysis to study matching rules such as previous-token, same-token, or positional offsets. *See also:* **Attention Score**, **Attention Pattern**, **OV Circuit / OV Matrix**.
 
 ## R
 
@@ -171,10 +171,10 @@ The residual stream is the main communication channel running through a transfor
 An S-inhibition head is a head identified in IOI-style circuits that suppresses names in the wrong structural role, helping narrow the candidate set before final name-moving heads act. Intuitively, it removes misleading alternatives so later components can make a cleaner choice. *See also:* **IOI (Indirect Object Identification)**, **Negative Name Mover Head**.
 
 **Softmax**  
-Softmax converts a vector of scores into positive numbers that sum to 1, with \(\operatorname{softmax}(z_i) = e^{z_i} / \sum_j e^{z_j}\). In transformers it is used both for attention patterns and final token probabilities. *See also:* **Attention Pattern**, **Logits**.
+Softmax converts a vector of scores into positive numbers that sum to 1, with $\operatorname{softmax}(z_i) = e^{z_i} / \sum_j e^{z_j}$. In transformers it is used both for attention patterns and final token probabilities. *See also:* **Attention Pattern**, **Logits**.
 
 **Sparse Autoencoder (SAE)**  
-A sparse autoencoder learns to reconstruct an activation \(x\) using a sparse latent code \(f\), often written as \(x \approx Df\) where most entries of \(f\) are zero. SAEs are popular in mech interp because they often recover cleaner, more human-readable features than raw neurons do. *See also:* **Dictionary Learning**, **Dead Feature**, **Monosemanticity**.
+A sparse autoencoder learns to reconstruct an activation $x$ using a sparse latent code $f$, often written as $x \approx Df$ where most entries of $f$ are zero. SAEs are popular in mech interp because they often recover cleaner, more human-readable features than raw neurons do. *See also:* **Dictionary Learning**, **Dead Feature**, **Monosemanticity**.
 
 **Superposition**  
 Superposition is the idea that a model may represent more features than it has dimensions by packing multiple features into overlapping directions. This is efficient, but it also causes interference and makes naive neuron-level interpretation much harder. *See also:* **Polysemanticity**, **Feature Geometry**, **Sparse Autoencoder (SAE)**.

@@ -1,0 +1,23 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# --- Jupyter / Colab ---
+.ipynb_checkpoints/
+
+# --- Secrets: session dumps may contain pasted tokens/keys. NEVER commit. ---
+research-loop/sessions/
+
+# --- Claude local overrides (machine-specific perms) ---
+.claude/settings.local.json
+
+# --- Env / local ---
+.env
+.venv/
+venv/
+
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db

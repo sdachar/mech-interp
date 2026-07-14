@@ -2,8 +2,8 @@
 
 **Cross-links:**
 - [textbook/01_transformer_from_scratch.md](../textbook/01_transformer_from_scratch.md)
-- [notebooks/00_prerequisites_pytorch.ipynb](../notebooks/00_prerequisites_pytorch.ipynb)
-- [cheatsheets/00_linear_algebra.md](../cheatsheets/00_linear_algebra.md)
+- [00_prerequisites/pytorch_refresher.ipynb](../00_prerequisites/pytorch_refresher.ipynb)
+- [cheatsheets/00a_linear_algebra.md](../cheatsheets/00a_linear_algebra.md)
 
 Linear algebra is the language of modern machine learning.
 If you have ever seen a model produce a long list of numbers and wondered, "what am I supposed to *do* with this?", this chapter is the bridge.

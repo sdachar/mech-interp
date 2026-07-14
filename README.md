@@ -15,10 +15,10 @@ If you want to go from "I know transformers at a high level" to "I can inspect a
 
 | # | Topic | Difficulty | Time | Textbook | Notebook | Cheatsheet |
 |---|---|---|---|---|---|---|
-| P1 | Linear Algebra Refresher | 🟢 | 1-2 hrs | [Chapter](00_prerequisites/linear_algebra_refresher.md) | [Notebook](notebooks/00a_linear_algebra_refresher.ipynb) | [Cheatsheet](cheatsheets/00a_linear_algebra.md) |
+| P1 | Linear Algebra Refresher | 🟢 | 1-2 hrs | [Chapter](00_prerequisites/linear_algebra_refresher.md) | — | [Cheatsheet](cheatsheets/00a_linear_algebra.md) |
 | P2 | PyTorch Refresher | 🟢 | 1-2 hrs | — | [Notebook](00_prerequisites/pytorch_refresher.ipynb) | [Cheatsheet](cheatsheets/00b_pytorch.md) |
-| P3 | Transformer Architecture | 🟢 | 2-3 hrs | [Chapter](00_prerequisites/transformer_architecture.md) | [Notebook](notebooks/00c_transformer_architecture.ipynb) | [Cheatsheet](cheatsheets/00c_transformer_architecture.md) |
-| P4 | Probability & Basics | 🟢 | 1-2 hrs | [Chapter](00_prerequisites/probability_and_basics.md) | [Notebook](notebooks/00d_probability_and_basics.ipynb) | [Cheatsheet](cheatsheets/00d_probability_and_basics.md) |
+| P3 | Transformer Architecture | 🟢 | 2-3 hrs | [Chapter](00_prerequisites/transformer_architecture.md) | — | [Cheatsheet](cheatsheets/00c_transformer_architecture.md) |
+| P4 | Probability & Basics | 🟢 | 1-2 hrs | [Chapter](00_prerequisites/probability_and_basics.md) | — | [Cheatsheet](cheatsheets/00d_probability_and_basics.md) |
 | 01 | Transformer from Scratch | 🟢 | 3-5 hrs | [Chapter](textbook/01_transformer_from_scratch.md) | [Notebook](notebooks/01_transformer_from_scratch.ipynb) | [Cheatsheet](cheatsheets/01_transformer_from_scratch.md) |
 | 02 | Intro to Mech Interp & TransformerLens | 🟢 | 2-4 hrs | [Chapter](textbook/02_intro_to_mech_interp_and_transformerlens.md) | [Notebook](notebooks/02_transformerlens_and_induction_heads.ipynb) | [Cheatsheet](cheatsheets/02_transformerlens_and_induction_heads.md) |
 | 03 | Linear Probes & Probing | 🟡 | 2-4 hrs | [Chapter](textbook/03_linear_probes_and_probing.md) | [Notebook](notebooks/03_linear_probes.ipynb) | [Cheatsheet](cheatsheets/03_linear_probes.md) |

@@ -3,7 +3,7 @@
 > Cross-links:
 > [Chapter 07: Circuits & IOI](07_circuits_and_ioi.md) ·
 > [Chapter 08: Attribution & SAE Circuits](08_attribution_and_sae_circuits.md) ·
-> [Chapter 09c: OthelloGPT](09c_othello_gpt.md) ·
+> [Chapter 09c: OthelloGPT](09c_othellogpt.md) ·
 > [Chapter 03: Linear Probes & Probing](03_linear_probes_and_probing.md) ·
 > [Chapter 02: Intro to Mech Interp & TransformerLens](02_intro_to_mech_interp_and_transformerlens.md) ·
 > [Glossary](../GLOSSARY.md)

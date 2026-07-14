@@ -4,7 +4,7 @@
 > [Chapter 07: Circuits & IOI](07_circuits_and_ioi.md) ·
 > [Chapter 08: Attribution & SAE Circuits](08_attribution_and_sae_circuits.md) ·
 > [Chapter 09b: Grokking & Modular Arithmetic](09b_grokking_and_modular_arithmetic.md) ·
-> [Chapter 09c: OthelloGPT](09c_othello_gpt.md) ·
+> [Chapter 09c: OthelloGPT](09c_othellogpt.md) ·
 > [Chapter 10: Activation Oracles](10_activation_oracles.md) ·
 > [Glossary](../GLOSSARY.md)
 
