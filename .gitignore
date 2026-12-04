@@ -21,3 +21,4 @@ venv/
 # --- OS / editor cruft ---
 .DS_Store
 Thumbs.db
+field-map/_sources/
