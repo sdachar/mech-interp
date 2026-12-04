@@ -18,6 +18,52 @@ work and why a frontier lead cares. **Paper attributions below are from my knowl
 (model cutoff Jan 2026) and should be spot-verified before you cite them** — the field moves
 monthly; I did not run a citation-verifier over this file (offer stands if you want one).
 
+
+---
+
+## 🔄 December 2026 re-prioritisation (read this before the tiers below)
+
+*Based on the fact-checked [Field Map](field-map/README.md). The tiers below were written earlier
+from model knowledge. They still hold as a **learning** plan, but the field has shifted, so the
+**ordering** for your goal changes.*
+
+**What changed since the tiers were written:**
+- **The yardstick moved** (in safety-motivated interp): from "is the explanation compelling?" to
+  "does it beat a tuned baseline on a task that matters?" (GDM's *Pragmatic Vision*, Dec 2025;
+  Anthropic interp priorities, Dec 2026).
+- **Tier B (SAE frontier) and Tier C (circuit tracing)** lost research priority *in safety-motivated interp* (academic science-interp still values them). SAEs underperformed
+  linear probes downstream (GDM, Mar 2025), and Anthropic is moving to native neurons and heads rather
+  than sparse replacement models (Dec 2026). Learn them; don't build a research identity on them.
+- **Tier D (reasoning/CoT) and Tier E (safety applications)** became the mainstream. They are also
+  your existing interests, which is good, but they will be crowded.
+- **New since the tiers:** readers / meta-models (activation oracles → NLAs → J-lens), **model
+  forensics**, **production probes and probe evasion**, **eval awareness** (verbalized and
+  unverbalized), **science of post-training** (e.g. SFT drives safety), and **model character** (persona
+  vectors, assistant axis).
+- **Tooling:** the field's research default is now **nnsight or raw hooks on Qwen 3.5/3.6, Gemma 3 +
+  Gemma Scope 2, or DeepSeek v4 flash, on rented GPUs**. TransformerLens and Colab remain right for the
+  textbook.
+
+**New recommended sequencing for your goal:**
+1. Fix `AUDIT_FINDINGS.md` P0/P1 (unchanged).
+2. **Tier F (rigor) + Tier D (reasoning/CoT) + the new "Tier J" below.** Rigor and baselines are now the
+   field's currency.
+3. **Tier E (safety applications)**, updated with the 2026 scorecard (`field-map/05`).
+4. **Tier G (tooling at scale)**: nnsight on modern open models. Do this early, since it gates all research.
+5. Tier A (automated circuits), Tier B/C (SAEs, circuit tracing), Tiers H/I as foundations, read
+   critically.
+
+### Tier J (new): Readers, auditing and applied interp, 2025–2026
+- **Activation oracles, NLAs, J-lens**: how they work, and the **text-inversion control** that tests
+  whether they read activations or the transcript.
+- **Auditing**: auditing games, AuditBench, the tool-to-agent gap; building **model organisms** with SDF.
+- **Production probes**: long-context aggregation, cascades, low-base-rate precision, and **probe
+  evasion** (Obfuscated Activations, RL-Obfuscation, Neural Chameleons).
+- **Model forensics and eval awareness**: CoT reading → counterfactual edits; the ground-truth problem.
+- *Effort:* one chapter plus notebook, built on Qwen 3.5/3.6 with nnsight. It's the highest-leverage
+  addition for 2026-era research.
+
+
 ---
 
 ## Tier A — Complete the causal-methods toolkit *(highest leverage; small additions)*

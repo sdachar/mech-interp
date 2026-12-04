@@ -218,3 +218,91 @@ _This glossary currently has no core entries under Y._
 ## Z
 
 _This glossary currently has no core entries under Z._
+
+---
+
+## Frontier Terms (2024–2026)
+
+*Added 2026-12-04 from the [Field Map](field-map/README.md). These terms date fast; check the field
+map's "last reviewed" stamp. Sources for each are in `field-map/`.*
+
+**Activation Oracle (AO)**  
+A language model trained to answer natural-language questions about another model's activations (Karvonen et al., Dec 2025). It was the best white-box tool in AuditBench, but independent red-teams found it weak on hard tasks. *See also:* **Meta-Model**, **Natural Language Autoencoder (NLA)**, **Text-Inversion Control**.
+
+**Attribution Graph**  
+A graph of how features in a *replacement model* (usually cross-layer transcoders) influence each other and the output on one prompt (Anthropic, Mar 2025). It is useful for generating hypotheses, but it explains only part of the computation. *See also:* **Transcoder**, **Replacement Model**.
+
+**AuditBench**  
+Anthropic's 2026 benchmark of 56 models with implanted hidden behaviours, used to test auditing agents and their tools. Its headline result: scaffolded black-box tools beat white-box ones. *See also:* **Auditing Game**, **Model Organism**, **Tool-to-Agent Gap**.
+
+**Auditing Game**  
+A blind exercise where auditors try to discover a behaviour or objective deliberately implanted in a model. It gives interp a measurable target with ground truth. *See also:* **Model Organism**.
+
+**Crosscoder**  
+A sparse dictionary trained jointly across layers or across *models*, so shared and model-specific features can be compared. It is a main tool for white-box **model diffing**. *See also:* **Model Diffing**, **Sparse Autoencoder (SAE)**.
+
+**Emergent Misalignment (EM)**  
+Narrow fine-tuning (e.g. on insecure code) producing broadly misaligned behaviour. It is often mediated by a single "misaligned persona" direction. *See also:* **Persona Vector**, **Concept-Ablation Fine-Tuning (CAFT)**.
+
+**Concept-Ablation Fine-Tuning (CAFT)**  
+Controlling what a model learns during fine-tuning by ablating unwanted concept directions, with no change to the data or loss. It cut emergent misalignment about 10×. *See also:* **Intentional Design**.
+
+**Eval Awareness**  
+A model recognising that it is being tested, which may change its behaviour. *Verbalized* eval awareness appears in the chain of thought. *Unverbalized* eval awareness does not, so only internals could detect it, and current detectors fail on model organisms. *See also:* **Ground-Truth Problem**.
+
+**Ground-Truth Problem (for unverbalized cognition)**  
+Outside model organisms there is no label for hidden cognition. Inside them the hiding was trained in and may not be natural. Any claim about unverbalized cognition must state which label it uses.
+
+**Intentional Design**  
+Goodfire's term for using interp to steer *training* (e.g. probes as RL rewards), not just to read finished models. Its main risk is the model learning to fool the probe. *See also:* **Probe Evasion / Obfuscation**.
+
+**J-Lens (Jacobian Lens) / J-Space**  
+Anthropic's 2026 method for reading intermediate variables as single tokens, via Jacobians of later computation. The "J-space" is a small, flexibly routed workspace. A successor, the J++ lens, followed. *See also:* **Logit Lens**, **Meta-Model**.
+
+**Meta-Model**  
+A model trained to interpret another model's activations, e.g. activation oracles and NLAs. Sometimes called an "interpretability foundation model." *See also:* **Text-Inversion Control**.
+
+**Model Diffing**  
+Finding what changed between two models (e.g. before and after fine-tuning), with black-box diffing agents or white-box tools like crosscoders and activation differences. *See also:* **Crosscoder**.
+
+**Model Forensics**  
+Investigating whether a model's concerning action reflects real misalignment or a benign cause like confusion. The baseline protocol is to read the CoT for hypotheses, then test them with counterfactual prompt edits (GDM, 2026).
+
+**Model Organism**  
+A model deliberately trained to exhibit a behaviour of interest (deception, a backdoor, a hidden objective) so methods can be tested against known ground truth. Beware: implanting a behaviour can leave artifacts that make detection easier than in real models.
+
+**Natural Language Autoencoder (NLA)**  
+A pair of models trained with RL: one verbalizes an activation as text, the other reconstructs the activation from that text (Anthropic, May 2026). Used in pre-deployment audits and, per Anthropic (Dec 2026), in internal production monitoring. It can confabulate. *See also:* **Meta-Model**.
+
+**Parameter Decomposition (APD / SPD / VPD)**  
+Decomposing a network's *weights*, not its activations, into simple mechanisms (Goodfire). It is the main "ambitious" interp bet as of 2026, so far shown only on small models.
+
+**Persona Vector**  
+A direction in activation space corresponding to a character trait (e.g. sycophancy, evil). It is used to monitor and steer traits and to flag training data. *See also:* **Emergent Misalignment (EM)**.
+
+**Pragmatic Interpretability**  
+The stance, articulated by GDM in Dec 2025, that interp should be judged on tasks that matter against tuned baselines, rather than aiming for complete reverse-engineering. Its counter-position is "ambitious interpretability."
+
+**Probe Evasion / Obfuscation**  
+Defeating latent probes while still producing the behaviour. It has been shown with adversarial input suffixes, RL against the probe, and trigger-conditioned fine-tuning, which in some cases transfers to unseen probes. It is the white-box twin of CoT obfuscation.
+
+**Production Probe / Probe Cascade**  
+A cheap linear or attention probe that screens all traffic and escalates uncertain cases to an LLM classifier. Deployed in Gemini and Claude in 2026. It wins on cost, not raw accuracy.
+
+**Replacement Model**  
+An interpretable stand-in (e.g. built from transcoders) trained to mimic a model's computation. Its explanations are only as good as its fidelity. *See also:* **Attribution Graph**.
+
+**Synthetic Document Fine-Tuning (SDF)**  
+Teaching a model a belief by fine-tuning it on generated documents written as if the belief were true. Used to build model organisms and plant facts.
+
+**Text-Inversion Control**  
+A baseline for meta-models: give a text-only model the same transcript. If it answers as well, the meta-model is reading the text, not the activations.
+
+**Thought Anchors**  
+Sentences in a chain of thought that disproportionately determine the final answer. They are found by resampling from each sentence onward and measuring how much the answer changes.
+
+**Tool-to-Agent Gap**  
+The AuditBench finding that tools which surface accurate evidence in isolation often don't improve an auditing agent's performance.
+
+**Transcoder**  
+A sparse layer trained to approximate an MLP's input→output map with interpretable features. It is the building block of cross-layer transcoders and attribution graphs. *See also:* **Sparse Autoencoder (SAE)**.

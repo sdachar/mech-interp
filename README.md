@@ -32,6 +32,20 @@ If you want to go from "I know transformers at a high level" to "I can inspect a
 | 09c | OthelloGPT | 🔴 | 3-5 hrs | [Chapter](textbook/09c_othellogpt.md) | [Notebook](notebooks/09c_othellogpt.ipynb) | [Cheatsheet](cheatsheets/09c_othellogpt.md) |
 | 10 | Activation Oracles & Logit Lens | 🔴 | 3-5 hrs | [Chapter](textbook/10_activation_oracles.md) | [Notebook](notebooks/10_activation_oracles.ipynb) | [Cheatsheet](cheatsheets/10_activation_oracles.md) |
 | 99 | Open Problems & Next Steps | 🔴 | 1-2 hrs | [Chapter](textbook/99_open_problems_and_next_steps.md) | — | — |
+| FM | **Field Map (Dec 2026)**: where the field was, is, and is going | 🔴 | 2-3 hrs | [Field Map](field-map/README.md) | — | [Positioning](field-map/06_directions_and_positioning.md) |
+
+## 🗺️ Where the Field Is Now
+
+The chapters above teach the **foundations**: roughly the 2020–2024 canon. The field has since
+moved, especially in safety-motivated interp: from "explain the circuit" to "beat a tuned baseline on
+a task that matters" (probes in production, auditing, model forensics, CoT faithfulness, and readers
+like NLAs and the J-lens). Read the **[Field Map](field-map/README.md)** after Chapter 08, or whenever
+you're choosing a research direction. It is a sourced, fact-checked, dated snapshot of the labs, the
+people, the debates, an applied-interp scorecard, and where to position yourself.
+
+> Grokking, OthelloGPT, IOI and toy models remain excellent *learning* material. As of 2026, in
+> *safety-motivated* interp, they are generally not where new *research* is most valued. Academic
+> science-interp still values mechanism-level work. See [`field-map/06`](field-map/06_directions_and_positioning.md).
 
 ## 🧭 How to Use This Repo
 

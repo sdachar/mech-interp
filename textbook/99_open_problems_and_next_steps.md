@@ -21,6 +21,49 @@ That means two things are true at once:
 That combination is rare.
 It is also exciting.
 
+## ⚠️ 2026 Update: Read This First
+
+*Added 2026-12-04. Full, sourced details: [Field Map](../field-map/README.md).*
+
+This chapter's themes (induction, superposition, circuit discovery, SAE development, world models)
+reflect the **2022–2024** open-problems canon, inspired by "200 Concrete Open Problems." They are
+still excellent **practice problems**: each starter project below teaches real skills. But the
+research frontier has moved, and you should know how before you pick a project to *publish*.
+
+**What changed.** Safety-motivated interp now judges work by whether it **beats a tuned baseline
+(prompting, reading the chain of thought, a linear probe, a black-box agent) on a task that matters**.
+Neel Nanda, whose "200 problems" inspired this chapter, wrote in his MATS 12.0 doc (Oct 2026) that
+"pure" interp for its own sake ("grokking, circuit finding for its own sake, SAE hill-climbing, toy
+models, very theoretical work") "no longer interests me that much."  That is one influential view, not the whole field. Academic
+science-interp still values mechanism-level work (see
+[Field Map §04.11](../field-map/04_debates_and_cruxes.md)).
+
+**How to use the themes below in 2026:**
+
+| Theme | Still valuable as practice? | As a 2026 *research* topic |
+|---|---|---|
+| 1. Induction / ICL | Yes | Low priority unless tied to a downstream question |
+| 2. Superposition (toy models) | Yes | Low; the live version is computation-in-superposition in *weights* (parameter decomposition) |
+| 3. Circuit discovery at scale | Yes | Medium, *if* tested against baselines (e.g. "can attribution graphs find what guess-and-check can't?") |
+| 4. SAE development | Yes | Low for new architectures; medium for **SAEs as discovery tools** with downstream evaluation |
+| 5. World models | Yes | Low as stated; medium for "what do models represent about the *user*?" |
+| 6. Safety-relevant interp | Yes | **High**. This is where the field went; see the list below |
+| 7. Theory | Yes | Contested; see the ambitious-vs-pragmatic debate |
+
+**2026 open problems the field is actively working on** (details and sources in
+[Field Map §05–06](../field-map/06_directions_and_positioning.md)):
+1. **Detecting unverbalized cognition** (eval awareness, concealment) when there's no ground truth.
+2. **CoT faithfulness and monitorability**, including thought anchors and when the CoT is causally
+   load-bearing.
+3. **Model forensics:** was a sketchy action misalignment or confusion?
+4. **Red-teaming "readers"** (NLAs, J-lens, activation oracles): do they read activations or just the text?
+5. **Probes under optimisation pressure:** do latent monitors survive being trained against?
+6. **Model diffing** to debug what fine-tuning and post-training actually changed.
+7. **Interp of latent-reasoning models**, where there is no legible CoT to read.
+
+> **Before picking any project:** replicate one published result on a modern open model (Qwen 3.5/3.6,
+> Gemma 3) first, and design the baseline before the method.
+
 ## Introduction: Why Open Problems Matter
 
 ### The field is still early
