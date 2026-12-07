@@ -303,7 +303,9 @@ general skill, not a probe-specific trick.
 ## 11.9 Running this at research scale
 
 The notebook uses raw PyTorch hooks on `Qwen/Qwen3-0.6B`. On a rented GPU with a 4B+ model, the
-same probe in nnsight looks like this. Tested with nnsight 0.8.4 and transformers 5.x, where a
+same probe in nnsight looks like this (`LanguageModel` still works in nnsight 0.8.4 but is deprecated
+in favour of `nnsight.modeling.transformers.TransformersModel`; see chapter 12 §12.7). Tested with
+nsight 0.8.4 and transformers 5.x, where a
 decoder layer's output is the hidden-state **tensor**. In older transformers (4.x) it was a
 **tuple** whose first element is the tensor. On transformers 5.x, the `[0]` that older tutorials
 use silently selects the *first prompt in the batch* instead of the hidden states, so check the

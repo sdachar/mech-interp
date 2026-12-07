@@ -1,0 +1,11 @@
+# Ch12 fact-check r2 (2026-12-07)
+- Arditi NeurIPS 2024: CORRECT. https://neurips.cc/virtual/2024/poster/93566 (proceedings file f545448535dfde4f9786555403ab7c49). Authors Arditi, Obeso, Syed, Paleka, Panickssery, Gurnee, Nanda.
+- "Harm vs refusal ... different token positions": CORRECT in substance. Zhao et al., arXiv 2507.11878, "LLMs Encode Harmfulness and Refusal Separately": harmfulness at t_inst (last instruction token), refusal at t_post-inst. IMPRECISE: no citation given. Fix: add the link [Zhao et al., 2507.11878](https://arxiv.org/abs/2507.11878).
+- "Arditi also show adversarial suffixes suppress the refusal direction's expression": CORRECT-ish. The abstract says they analyze "how adversarial suffixes suppress propagation of the refusal-mediating direction". Fix: "suppress the propagation of the refusal direction".
+- Zero vs mean ablation, "affine-editing critique": IMPRECISE. Source is Marshall et al., "Refusal in LLMs is an Affine Function", 2411.09003 (ACE): the neutral point is a baseline, not the origin. I found no source for the exact formula as written, but it matches ACE's baseline-term idea; ACE edits one layer. Fix: cite https://arxiv.org/abs/2411.09003 and say "in the spirit of affine concept editing (ACE)".
+- CAST gate "add alpha*v only if cos(h, c) > theta": CORRECT in spirit (condition vector, similarity threshold; ICLR 2025 Spotlight). I could not verify the exact cosine form against the paper body; the abstract describes only "activation patterns". Hedge: "when the hidden state's similarity to a condition direction exceeds a threshold".
+- Assistant axis row cites Neel's MATS digest: CORRECT. field-map/sources/neel_mats12_digest.md line 47 lists the assistant axis (2601.10387) under "Science of model character".
+- "They find the cone with gradient-based optimisation": CORRECT. The 2502.17420 abstract: "novel gradient-based approach to representation engineering ... to identify refusal directions".
+- Feature clamping / Golden Gate Claude: CORRECT. Scaling Monosemanticity (May 2024) clamped the Golden Gate Bridge feature at 10x its max activation. "SAE version of steering; AxBench's negative result applies" is an inference, not a source claim. Soften: "AxBench's SAE result is relevant".
+No WRONG; all IMPRECISE items have fixes.
+VERDICT: PASS

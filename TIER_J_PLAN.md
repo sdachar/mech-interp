@@ -32,7 +32,7 @@ and goes through the Stage 9 fact-check.
 
 ## Stages (chapter + notebook + cheatsheet each, executed, then committed)
 - [x] 1. Ch 11 — Probes in production: monitoring, cascades, low base rates, evasion (technique 1)
-- [ ] 2. Ch 12 — Steering vs prompting, and the refusal direction / abliteration (techniques 2–3)
+- [x] 2. Ch 12 — Steering vs prompting, and the refusal direction / abliteration (techniques 2–3)
 - [ ] 3. Ch 13 — Model diffing, model forensics, eval awareness (technique 4 + forensics)
 - [ ] 4. Ch 14 — Readers: activation oracles, NLAs, J-lens, Patchscopes; text-inversion control (technique 5)
 - [ ] 5. Ch 15 — SAEs and attribution graphs as applied tools; random-SAE sanity check (techniques 6–7)
@@ -47,3 +47,6 @@ and goes through the Stage 9 fact-check.
 | 1 (ch 11) | 1 | FAIL (2 WRONG: Kramár ">=1%" scope; "complex" quote) | PASS WITH FIXES (5 must-fix: OOD n/confound, padding artefact, cascade mismatch, controls, nnsight off-by-one) | Notebook rewritten; reran |
 | 1 (ch 11) | 2 | PASS once 2 IMPRECISE fixed | PASS WITH FIXES (1 must-fix: jailbreak claim unmeasured) | Measured refusal 0.63/0.60/0.00 (n=30), Chinese markers added |
 | 1 (ch 11) | 3 | PASS | PASS | Non-blocking text fixes applied |
+| 2 (ch 12) | 1 | PASS (0 WRONG; 6 IMPRECISE fixed) | PASS WITH FIXES (4 must-fix: refusal metric rewards broken model, random-control misreported, mini-AxBench tilted, missing controls) | Notebook rewritten: coherence metric, Wilson CIs, ocean control, equivalence at all positions, tuned steering |
+| 2 (ch 12) | 2 | PASS (0 WRONG; 5 IMPRECISE fixed) | PASS WITH FIXES (2 must-fix: repetition check, on-task check) | Re-run |
+| 2 (ch 12) | 3 | — | PASS | 4 optional wording fixes applied |
