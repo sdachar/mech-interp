@@ -35,7 +35,7 @@ and goes through the Stage 9 fact-check.
 - [x] 2. Ch 12 — Steering vs prompting, and the refusal direction / abliteration (techniques 2–3)
 - [ ] 3. Ch 13 — Model diffing, model forensics, eval awareness (technique 4 + forensics)
 - [ ] 4. Ch 14 — Readers: activation oracles, NLAs, J-lens, Patchscopes; text-inversion control (technique 5)
-- [ ] 5. Ch 15 — SAEs and attribution graphs as applied tools; random-SAE sanity check (techniques 6–7)
+- [x] 5. Ch 15 — SAEs and attribution graphs as applied tools; random-SAE sanity check (techniques 6–7)
 - [ ] 6. Ch 16 — Auditing and model organisms: auditing games, AuditBench, SDF, tool-to-agent gap
 - [ ] 7. Ch 17 — Training-side interp: CAFT, training-data attribution, unlearning ("also used")
 - [ ] 8. Integrate: README learning path, ROADMAP Tier J status, GLOSSARY, REFERENCES, requirements
@@ -50,3 +50,6 @@ and goes through the Stage 9 fact-check.
 | 2 (ch 12) | 1 | PASS (0 WRONG; 6 IMPRECISE fixed) | PASS WITH FIXES (4 must-fix: refusal metric rewards broken model, random-control misreported, mini-AxBench tilted, missing controls) | Notebook rewritten: coherence metric, Wilson CIs, ocean control, equivalence at all positions, tuned steering |
 | 2 (ch 12) | 2 | PASS (0 WRONG; 5 IMPRECISE fixed) | PASS WITH FIXES (2 must-fix: repetition check, on-task check) | Re-run |
 | 2 (ch 12) | 3 | — | PASS | 4 optional wording fixes applied |
+| 5 (ch 15) | 1 | PASS (0 WRONG; 4 IMPRECISE fixed) | PASS WITH FIXES (4 must-fix: IOI gender/position confound, probing text vs output, overclaimed trained-vs-random separation, weak ablation control) | Balanced IOI, OOD probing over 5 splits, held-out + size/density-matched controls; controls exposed an indexing bug, fixed |
+| 5 (ch 15) | 2 | — | PASS WITH FIXES (2 wording must-fix) | Split by name pair, re-run |
+| 5 (ch 15) | 3 | — | PASS | |

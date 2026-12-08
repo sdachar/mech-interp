@@ -3,7 +3,7 @@ torch>=2.0.0
 torchvision>=0.15.0
 
 # Mechanistic interpretability tooling
-transformer_lens>=1.14.0
+transformer_lens>=1.14.0,<4  # 4.0 removed HookedTransformer, which notebooks 02-10 and 15 use
 sae_lens>=3.0.0
 nnsight>=0.3.0
 
