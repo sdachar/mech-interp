@@ -33,7 +33,7 @@ and goes through the Stage 9 fact-check.
 ## Stages (chapter + notebook + cheatsheet each, executed, then committed)
 - [x] 1. Ch 11 — Probes in production: monitoring, cascades, low base rates, evasion (technique 1)
 - [x] 2. Ch 12 — Steering vs prompting, and the refusal direction / abliteration (techniques 2–3)
-- [ ] 3. Ch 13 — Model diffing, model forensics, eval awareness (technique 4 + forensics)
+- [x] 3. Ch 13 — Model diffing, model forensics, eval awareness (technique 4 + forensics)
 - [x] 4. Ch 14 — Readers: activation oracles, NLAs, J-lens, Patchscopes; text-inversion control (technique 5)
 - [x] 5. Ch 15 — SAEs and attribution graphs as applied tools; random-SAE sanity check (techniques 6–7)
 - [x] 6. Ch 16 — Auditing and model organisms: auditing games, AuditBench, SDF, tool-to-agent gap
@@ -60,3 +60,6 @@ and goes through the Stage 9 fact-check.
 | 4 (ch 14) | 2 | PASS | PASS WITH FIXES (3 must-fix: stale bullets, self-report miscount, FC false positives omitted) | Probe trained at all α with varied negatives; FC calibrated on random too |
 | 4 (ch 14) | 3 | — | PASS WITH FIXES (1 wording must-fix) | Self-report = uninformative, not negative |
 | 4 (ch 14) | 4 | — | PASS | |
+| 3 (ch 13) | 1 | PASS (0 WRONG; 4 IMPRECISE fixed) | PASS WITH FIXES (6 must-fix: no forensics lab, thought-anchor confounds, floor-effect eval gap, diffing controls) | Notebook rewritten: forensics lab, per-prefix anchors, mid-range eval gap, Oslo control, mixed-raw |
+| 3 (ch 13) | 2 | PASS (3 wording fixes) | PASS WITH FIXES (3 must-fix: truncated-reasoning naming, raw-mix overlap confound, forensics verdicts) | Disjoint readout corpus (rank 93 vs ~6,300), Fisher test + 3 verdicts; extractor bug and ceiling problem found and fixed along the way |
+| 3 (ch 13) | 3 | — | PASS | Small wording fixes |
