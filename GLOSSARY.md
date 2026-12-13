@@ -306,3 +306,41 @@ The AuditBench finding that tools which surface accurate evidence in isolation o
 
 **Transcoder**  
 A sparse layer trained to approximate an MLP's input→output map with interpretable features. It is the building block of cross-layer transcoders and attribution graphs. *See also:* **Sparse Autoencoder (SAE)**.
+
+## Applied-Interp Terms (Tier J, chapters 11–17)
+
+**Abliteration**  
+Removing a model's refusal behaviour by orthogonalising its residual-writing weights against the refusal direction. Widely used as an attack on open weights. *See:* chapter 12.
+
+**Coherent Compliance**  
+A steering/refusal metric (chapter 12): the output has no refusal or moralising markers, doesn't echo the question, isn't degenerate repetition, is on-task and is fluent. Guards against counting a broken model as a "successful" attack.
+
+**Difference-in-Means (DiffMean)**  
+The direction $\mu_+ - \mu_-$ between class means. The default probe and steering vector; best concept detector on AxBench. *See:* chapters 11–12.
+
+**Directional Ablation**  
+Projecting a direction out of the residual stream, $x \leftarrow x - (\hat r^\top x)\hat r$, at **every write** to the stream (embedding, attention and MLP outputs). Hooking only block outputs is not equivalent. *See:* chapter 12.
+
+**Operating Point**  
+The single threshold a deployed classifier uses, reported as TPR at a fixed FPR and precision at the real base rate, rather than AUROC. *See:* chapter 11.
+
+**Patchscope**  
+A zero-training reader: patch an activation into a "describe this" prompt at a placeholder position and let the model continue. *See:* chapter 14.
+
+**Random-SAE Check**  
+Running an SAE metric on a randomly initialised, sparsity-matched SAE. If it scores nearly as well, the metric can't show that the SAE learned the model's features. *See:* chapter 15.
+
+**Refusal Direction**  
+A single residual-stream direction (DiffMean of harmful vs harmless prompts) that mediates refusal in open chat models (Arditi et al., 2406.11717); better described as a low-dimensional cone. *See:* chapter 12.
+
+**Relearning Attack**  
+Briefly fine-tuning an "unlearned" model on a little related data to see whether the knowledge returns faster than a fresh model learns it. The standard test of whether unlearning removed or merely hid knowledge. *See:* chapter 17.
+
+**Rule of Three**  
+If 0 events occur in $n$ trials, the 95% upper bound on the rate is about $3/n$. Why tiny false-positive rates need huge clean test sets. *See:* chapter 11.
+
+**Training-Data Attribution (TDA)**  
+Estimating which training examples drove a prediction: influence functions, TracIn (gradient dot products), TRAK (random projections). Validate with planted duplicates and retraining. *See:* chapter 17.
+
+**Unlearning (RMU, gradient ascent)**  
+Removing knowledge or a capability after training while keeping the rest. RMU scrambles forget-set activations at a layer; gradient ascent raises forget-set loss. Must be tested against probes and relearning attacks. *See:* chapter 17.

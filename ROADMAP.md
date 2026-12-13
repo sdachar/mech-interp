@@ -60,8 +60,11 @@ from model knowledge. They still hold as a **learning** plan, but the field has 
 - **Production probes**: long-context aggregation, cascades, low-base-rate precision, and **probe
   evasion** (Obfuscated Activations, RL-Obfuscation, Neural Chameleons).
 - **Model forensics and eval awareness**: CoT reading → counterfactual edits; the ground-truth problem.
-- *Effort:* one chapter plus notebook, built on Qwen 3.5/3.6 with nnsight. It's the highest-leverage
-  addition for 2026-era research.
+- **Status (Dec 2026): built** as chapters 11–17 (probes in production; steering and the refusal
+  direction; diffing, forensics and eval awareness; readers; SAEs and attribution graphs as applied
+  tools; auditing and model organisms; training-side interp). Notebooks run on Qwen3-0.6B (GPT-2 small
+  for ch. 15); see [`TIER_J_PLAN.md`](TIER_J_PLAN.md). Natural next step: re-run the notebooks on
+  Qwen3-4B or Qwen3.5-4B on a rented GPU.
 
 
 ---

@@ -88,6 +88,50 @@ _(seed as chapters cite them — e.g. Elhage et al. "A Mathematical Framework fo
 **Standing lesson**
 - ⚠ **FLAG:** A research agent's *fetched summary* of the Anthropic priorities post produced a fake verbatim quote ("geared toward present-day safety applications"). The fact-checker caught it against the primary text. **Never take a quote from a summary.**
 
+## Tier J (chapters 11–17) — applied white-box interp (fact-checked per chapter; reports in `tier-j-review/`)
+
+Symbols as above: ✅ checked against the primary source by a fact-checker agent; ◐ checked via abstract or secondary source only.
+
+**Probes in production (ch. 11)**
+- ✅ Kramár et al., production-ready probes for Gemini — arXiv:2601.11516
+- ✅ Anthropic, next-generation Constitutional Classifiers (Jan 2026) — anthropic.com/research/next-generation-constitutional-classifiers
+- ✅ Hewitt & Liang, control tasks / selectivity — arXiv:1909.03368
+- ✅ Goldowsky-Dill et al., deception probes — arXiv:2502.03407 · ✅ black-to-white monitors — arXiv:2507.12691
+- ✅ Entity-level hallucination probes — arXiv:2509.03531
+- ✅ Bailey et al., Obfuscated Activations — arXiv:2412.09565 · ✅ RL-Obfuscation — arXiv:2506.14261 · ✅ Neural Chameleons — arXiv:2512.11949
+- ✅ XSTest — arXiv:2308.01263
+
+**Steering and the refusal direction (ch. 12)**
+- ✅ Arditi et al., refusal is mediated by a single direction — arXiv:2406.11717
+- ✅ Wollschläger et al., the geometry of refusal — arXiv:2502.17420
+- ✅ AxBench — arXiv:2501.17148 · ✅ SAE steering rebuttal — arXiv:2605.31183
+- ✅ Persona vectors — arXiv:2507.21509 · ✅ Persona features control EM — arXiv:2506.19823 · ✅ CAST — arXiv:2409.05907
+- ◐ Zhao et al., harmfulness vs refusal directions — arXiv:2507.11878 · ◐ Marshall et al., affine concept editing — arXiv:2411.09003
+
+**Diffing, forensics, eval awareness (ch. 13)**
+- ✅ Minder et al., narrow fine-tunes leave readable traces — arXiv:2510.13900
+- ✅ GDM model forensics — arXiv:2606.26071 · ✅ Bogdan et al., thought anchors — arXiv:2506.19143
+- ✅ Chen et al., reasoning models don't always say what they think — arXiv:2505.05410 · ✅ Arcuschin et al. — arXiv:2503.08679
+- ✅ Korbak et al., CoT monitorability — arXiv:2507.11473
+
+**Readers (ch. 14)**
+- ✅ Patchscopes — arXiv:2401.06102 · ✅ LatentQA — arXiv:2412.08686 · ✅ Activation oracles — arXiv:2512.15674
+- ✅ Natural Language Autoencoders — transformer-circuits.pub/2026/nla · ✅ Global workspace / J-lens — transformer-circuits.pub/2026/workspace
+
+**SAEs and attribution graphs (ch. 15)**
+- ✅ Kantamneni et al., SAE probing — arXiv:2502.16681 · ✅ Chanin et al., feature absorption — arXiv:2409.14507
+- ✅ Random/frozen SAE baselines — arXiv:2602.14111 · ✅ CRV (Meta FAIR) — arXiv:2510.09312
+- ✅ Attribution graphs methods — transformer-circuits.pub/2025/attribution-graphs/methods.html
+
+**Auditing and model organisms (ch. 16)**
+- ✅ Sleeper agents — arXiv:2401.05566 · ✅ Alignment faking — arXiv:2412.14093 · ✅ Emergent misalignment — arXiv:2502.17424
+- ✅ Hidden-objectives auditing game — arXiv:2503.10965 · ✅ AuditBench — arXiv:2602.22755 · ✅ UK AISI sandbagging game — arXiv:2512.07810
+
+**Training-side interp (ch. 17)**
+- ✅ CAFT — arXiv:2507.16795 · ✅ Grosse et al., influence functions — arXiv:2308.03296
+- ◐ TracIn — arXiv:2002.08484 · ◐ TRAK — arXiv:2303.14186
+- ✅ WMDP / RMU — arXiv:2403.03218 · ✅ Farrell et al., SAE unlearning — arXiv:2410.19278 · ✅ SSPU — arXiv:2505.24428 · ✅ Deeb & Roger, relearning — arXiv:2410.08827
+
 ## By experiment / direction
 _(empty — the loop appends here)_
 

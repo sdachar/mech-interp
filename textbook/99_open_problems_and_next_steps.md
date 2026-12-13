@@ -23,6 +23,11 @@ It is also exciting.
 
 ## ⚠️ 2026 Update: Read This First
 
+> **Tier J is now built.** Chapters 11–17 teach the applied techniques this update describes
+> (production probes, steering and the refusal direction, diffing/forensics/eval awareness, readers,
+> SAEs and attribution graphs as tools, auditing, training-side interp), each with a runnable notebook
+> and a frontier section. Start with [chapter 11](11_probes_in_production.md).
+
 *Added 2026-12-04. Full, sourced details: [Field Map](../field-map/README.md).*
 
 This chapter's themes (induction, superposition, circuit discovery, SAE development, world models)

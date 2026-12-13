@@ -38,7 +38,7 @@ and goes through the Stage 9 fact-check.
 - [x] 5. Ch 15 — SAEs and attribution graphs as applied tools; random-SAE sanity check (techniques 6–7)
 - [x] 6. Ch 16 — Auditing and model organisms: auditing games, AuditBench, SDF, tool-to-agent gap
 - [x] 7. Ch 17 — Training-side interp: CAFT, training-data attribution, unlearning ("also used")
-- [ ] 8. Integrate: README learning path, ROADMAP Tier J status, GLOSSARY, REFERENCES, requirements
+- [x] 8. Integrate: README learning path, ROADMAP Tier J status, GLOSSARY, REFERENCES, requirements
 - [ ] 9. Final cross-chapter fact-check + review on 11–17 and integration edits, until both pass
 
 ## Verification log

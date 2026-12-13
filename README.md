@@ -31,6 +31,13 @@ If you want to go from "I know transformers at a high level" to "I can inspect a
 | 09b | Grokking & Modular Arithmetic | 🔴 | 3-5 hrs | [Chapter](textbook/09b_grokking_and_modular_arithmetic.md) | [Notebook](notebooks/09b_grokking_and_modular_arithmetic.ipynb) | [Cheatsheet](cheatsheets/09b_grokking_and_modular_arithmetic.md) |
 | 09c | OthelloGPT | 🔴 | 3-5 hrs | [Chapter](textbook/09c_othellogpt.md) | [Notebook](notebooks/09c_othellogpt.ipynb) | [Cheatsheet](cheatsheets/09c_othellogpt.md) |
 | 10 | Activation Oracles & Logit Lens | 🔴 | 3-5 hrs | [Chapter](textbook/10_activation_oracles.md) | [Notebook](notebooks/10_activation_oracles.ipynb) | [Cheatsheet](cheatsheets/10_activation_oracles.md) |
+| 11 | Probes in Production: Monitoring, Cascades & Evasion | 🔴 | 3-5 hrs | [Chapter](textbook/11_probes_in_production.md) | [Notebook](notebooks/11_probes_in_production.ipynb) | [Cheatsheet](cheatsheets/11_probes_in_production.md) |
+| 12 | Steering vs Prompting & the Refusal Direction | 🔴 | 3-5 hrs | [Chapter](textbook/12_steering_and_refusal_direction.md) | [Notebook](notebooks/12_steering_and_refusal_direction.ipynb) | [Cheatsheet](cheatsheets/12_steering_and_refusal_direction.md) |
+| 13 | Model Diffing, Forensics & Eval Awareness | 🔴 | 3-5 hrs | [Chapter](textbook/13_model_diffing_forensics_eval_awareness.md) | [Notebook](notebooks/13_model_diffing_forensics_eval_awareness.ipynb) | [Cheatsheet](cheatsheets/13_model_diffing_forensics_eval_awareness.md) |
+| 14 | Readers: Activation Oracles, NLAs & the J-lens | 🔴 | 3-5 hrs | [Chapter](textbook/14_readers_aos_nlas_jlens.md) | [Notebook](notebooks/14_readers_aos_nlas_jlens.ipynb) | [Cheatsheet](cheatsheets/14_readers_aos_nlas_jlens.md) |
+| 15 | SAEs & Attribution Graphs as Applied Tools | 🔴 | 3-5 hrs | [Chapter](textbook/15_saes_and_attribution_graphs_applied.md) | [Notebook](notebooks/15_saes_and_attribution_graphs_applied.ipynb) | [Cheatsheet](cheatsheets/15_saes_and_attribution_graphs_applied.md) |
+| 16 | Auditing & Model Organisms | 🔴 | 3-5 hrs | [Chapter](textbook/16_auditing_and_model_organisms.md) | [Notebook](notebooks/16_auditing_and_model_organisms.ipynb) | [Cheatsheet](cheatsheets/16_auditing_and_model_organisms.md) |
+| 17 | Interpretability During Training: CAFT, Data Attribution, Unlearning | 🔴 | 3-5 hrs | [Chapter](textbook/17_training_side_interp.md) | [Notebook](notebooks/17_training_side_interp.ipynb) | [Cheatsheet](cheatsheets/17_training_side_interp.md) |
 | 99 | Open Problems & Next Steps | 🔴 | 1-2 hrs | [Chapter](textbook/99_open_problems_and_next_steps.md) | — | — |
 | FM | **Field Map (Dec 2026)**: where the field was, is, and is going | 🔴 | 2-3 hrs | [Field Map](field-map/README.md) | — | [Positioning](field-map/06_directions_and_positioning.md) |
 
@@ -46,6 +53,15 @@ people, the debates, an applied-interp scorecard, and where to position yourself
 > Grokking, OthelloGPT, IOI and toy models remain excellent *learning* material. As of 2026, in
 > *safety-motivated* interp, they are generally not where new *research* is most valued. Academic
 > science-interp still values mechanism-level work. See [`field-map/06`](field-map/06_directions_and_positioning.md).
+
+### Tier J: applied white-box interp (chapters 11–17)
+
+Chapters 11–17 teach the techniques the field actually uses in 2026, each from first principles
+to a "Frontier: what's happening now" section, with a notebook that runs end-to-end on
+`Qwen/Qwen3-0.6B` (GPT-2 small for chapter 15) on a laptop or free Colab. Every notebook has
+baselines, controls and honest null results, and every chapter passed independent fact-check and
+review rounds (reports in [`tier-j-review/`](tier-j-review/), log in [`TIER_J_PLAN.md`](TIER_J_PLAN.md)).
+Notebooks pin `transformer_lens<4` where needed: TransformerLens 4.0 removed `HookedTransformer`.
 
 ## 🧭 How to Use This Repo
 
