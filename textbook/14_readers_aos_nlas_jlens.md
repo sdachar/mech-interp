@@ -122,13 +122,14 @@ recognising a test.
 ## 14.2 How readers are used at the frontier
 
 - **Pre-deployment audits.** NLAs were used in the alignment audits of Claude Opus 4.6 and Claude
-  Mythos Preview. They surfaced eval awareness the model did not verbalize (about 16% of
+  Mythos Preview. Across these audits they surfaced eval awareness the model did not verbalize (about 16% of
   destructive-coding-test transcripts and about 26% of SWE-bench Verified problems, under 1% of
   opted-in real usage), and unverbalized reasoning about how it would be graded.
 - **Debugging.** NLAs traced an early Opus 4.6 habit of answering English prompts in other languages
   to malformed training data.
 - **Auditing games.** With NLAs, an auditing agent won Anthropic's game 12–15% of the time vs under 3% without NLAs (even with other interp tools); the authors call the game "a toy model of misalignment".
-- **Production monitoring.** Anthropic's Dec 2026 priorities post says NLAs and the oracle lens are
+- **Production monitoring.** Anthropic's Dec 2026 priorities post says NLAs and the "oracle lens" (a tool the post names
+  without describing; we don't know its construction) are
   "currently employed in our production monitoring pipelines" (internal training and deployment
   monitoring, not the user-serving path; chapter 11).
 - **AuditBench.** Among white-box tools given to auditing agents, activation oracles did best, but

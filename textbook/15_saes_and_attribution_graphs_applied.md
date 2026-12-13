@@ -76,6 +76,7 @@ about 1.2?
 | SAE steering vs prompting | Prompting beats all steering; SAEs not competitive | [AxBench, 2501.17148](https://arxiv.org/abs/2501.17148) |
 | SAE steering with supervised feature selection | "close to on par with the reference LoRA" (partial rebuttal) | [2605.31183](https://arxiv.org/abs/2605.31183) |
 | Trained SAEs vs frozen/random baselines | Random baselines nearly match trained SAEs on interpretability (0.87 vs 0.90), sparse probing (0.69 vs 0.72) and editing (0.73 vs 0.72) | [2602.14111](https://arxiv.org/abs/2602.14111) |
+| SAEs as an auditing agent's tool (AuditBench) | Limited signal; activation oracles were the best white-box tool, and scaffolded black-box tools beat white-box overall | [AuditBench](https://alignment.anthropic.com/2026/auditbench) |
 | Feature absorption | A general latent ("starts with S") fails to fire where a more specific latent absorbs it; found in "every LLM SAE we tested" | [Chanin et al., 2409.14507](https://arxiv.org/abs/2409.14507) |
 
 ### What the random-SAE check really shows

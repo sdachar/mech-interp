@@ -77,7 +77,7 @@ evaluation"), *unverbalized* if the dependence exists but the text never mention
 | **Activation difference (+ logit lens / steering)** | Mean $\Delta$ on the first few tokens of generic text | Simple, cheap, surprisingly informative on narrow fine-tunes | Traces can be artefacts of narrow training (below) |
 | **Crosscoders** | One sparse dictionary trained jointly on both models' activations; latents are "shared" or "model-specific" | Gives discrete, nameable differences | Sparsity artefacts can make latents *look* model-specific when they aren't; needs careful training |
 | **Weight diffs / parameter attribution** | Which weights changed most; which directions they write | Direct | Hard to interpret at scale |
-| **Readers on Δ** (chapter 14) | Ask an activation oracle or NLA to describe the difference | Natural-language output | Inherits the reader's confabulation risk |
+| **Readers on Δ** (chapter 14) | Ask an activation oracle (chapter 14's sense) or NLA to describe the difference | Natural-language output | Inherits the reader's confabulation risk |
 
 **The key positive result.** Minder et al. ([2510.13900](https://arxiv.org/abs/2510.13900)) found
 that narrow fine-tunes leave strong, readable traces in activation differences on the *first few

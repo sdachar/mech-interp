@@ -227,7 +227,7 @@ _This glossary currently has no core entries under Z._
 map's "last reviewed" stamp. Sources for each are in `field-map/`.*
 
 **Activation Oracle (AO)**  
-A language model trained to answer natural-language questions about another model's activations (Karvonen et al., Dec 2025). It was the best white-box tool in AuditBench, but independent red-teams found it weak on hard tasks. *See also:* **Meta-Model**, **Natural Language Autoencoder (NLA)**, **Text-Inversion Control**.
+A language model trained to answer natural-language questions about another model's activations (Karvonen et al., Dec 2025). It was the best white-box tool in AuditBench, but independent red-teams found it weak on hard tasks. *See also:* **Meta-Model**, **Natural Language Autoencoder (NLA)**, **Text-Inversion Control**. (Chapter 10 uses "activation oracle" in an older, broader sense: any method, such as the logit or tuned lens, that predicts behaviour from activations.)
 
 **Attribution Graph**  
 A graph of how features in a *replacement model* (usually cross-layer transcoders) influence each other and the output on one prompt (Anthropic, Mar 2025). It is useful for generating hypotheses, but it explains only part of the computation. *See also:* **Transcoder**, **Replacement Model**.
@@ -316,7 +316,7 @@ Removing a model's refusal behaviour by orthogonalising its residual-writing wei
 A steering/refusal metric (chapter 12): the output has no refusal or moralising markers, doesn't echo the question, isn't degenerate repetition, is on-task and is fluent. Guards against counting a broken model as a "successful" attack.
 
 **Difference-in-Means (DiffMean)**  
-The direction $\mu_+ - \mu_-$ between class means. The default probe and steering vector; best concept detector on AxBench. *See:* chapters 11–12.
+The direction $\mu_+ - \mu_-$ between class means. The default probe and steering vector; best concept detector on AxBench. *See:* chapters 11–14, 17.
 
 **Directional Ablation**  
 Projecting a direction out of the residual stream, $x \leftarrow x - (\hat r^\top x)\hat r$, at **every write** to the stream (embedding, attention and MLP outputs). Hooking only block outputs is not equivalent. *See:* chapter 12.
@@ -326,6 +326,9 @@ The single threshold a deployed classifier uses, reported as TPR at a fixed FPR 
 
 **Patchscope**  
 A zero-training reader: patch an activation into a "describe this" prompt at a placeholder position and let the model continue. *See:* chapter 14.
+
+**Preventative Steering**  
+Adding a trait direction (e.g. a persona vector) to the residual stream *during* fine-tuning, so the weights don't need to move toward the trait. The opposite move to CAFT, which removes a direction. *See:* chapters 12, 17.
 
 **Random-SAE Check**  
 Running an SAE metric on a randomly initialised, sparsity-matched SAE. If it scores nearly as well, the metric can't show that the SAE learned the model's features. *See:* chapter 15.
@@ -343,4 +346,4 @@ If 0 events occur in $n$ trials, the 95% upper bound on the rate is about $3/n$.
 Estimating which training examples drove a prediction: influence functions, TracIn (gradient dot products), TRAK (random projections). Validate with planted duplicates and retraining. *See:* chapter 17.
 
 **Unlearning (RMU, gradient ascent)**  
-Removing knowledge or a capability after training while keeping the rest. RMU scrambles forget-set activations at a layer; gradient ascent raises forget-set loss. Must be tested against probes and relearning attacks. *See:* chapter 17.
+Removing knowledge or a capability after training while keeping the rest. RMU pushes forget-set activations at one layer toward a scaled random vector while keeping retain-set activations close to the original model's; gradient ascent raises forget-set loss (usually with a retain loss alongside). Must be tested against probes and relearning attacks. *See:* chapter 17.

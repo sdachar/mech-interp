@@ -127,6 +127,20 @@ Symbols as above: ✅ checked against the primary source by a fact-checker agent
 - ✅ Sleeper agents — arXiv:2401.05566 · ✅ Alignment faking — arXiv:2412.14093 · ✅ Emergent misalignment — arXiv:2502.17424
 - ✅ Hidden-objectives auditing game — arXiv:2503.10965 · ✅ AuditBench — arXiv:2602.22755 · ✅ UK AISI sandbagging game — arXiv:2512.07810
 
+**Also cited in Tier J (non-arXiv; checked in the chapter fact-check rounds)**
+- ✅ "Current activation oracles are hard to use" (AO red-team, LW, Mar 2026) — lesswrong.com/posts/LXQBcztrWKhtcgQfJ
+- ✅ GLM-5 eval-awareness steering replication (LW) — lesswrong.com/posts/HhF5kESdtPHku7kim
+- ✅ Verbalized eval awareness inflates measured safety (LW, May 2026) — lesswrong.com/posts/mDriHK4beN5rq2tAA
+- ✅ Probes as RL penalties against reward hacking (AF, Dec 2025) — alignmentforum.org/posts/R5MdWGKsuvdPwGFBG
+- ✅ Model diffing agents (AF, Jun 2026) — alignmentforum.org/posts/qi4mNbZYAFDYwfRba
+- ✅ Automated auditing agents (Anthropic, Jul 2025) — alignment.anthropic.com/2025/automated-auditing
+- ✅ AuditBench (Anthropic, Mar 2026) — alignment.anthropic.com/2026/auditbench
+- ✅ Petri (Anthropic, Oct 2025) — alignment.anthropic.com/2025/petri · ✅ Docent (Transluce, Mar 2025) — transluce.org
+- ✅ Teaching Claude Why (Anthropic, May 2026) — alignment.anthropic.com/2026/teaching-claude-why · ✅ Model Spec Midtraining (Anthropic, May 2026)
+- ✅ OpenAI, CoT monitorability across the model lifecycle (Nov 2026; GPT-6 Astra degradation) — openai.com/safety-alignment/cot-monitorability-model-lifecycle
+- ✅ OpenAI, SAE latent attribution (Dec 2025) — openai.com/safety-alignment/sae-latent-attribution
+- ✅ Anthropic interpretability priorities update (3 Dec 2026) — transformer-circuits.pub/2026/priorities-update
+
 **Training-side interp (ch. 17)**
 - ✅ CAFT — arXiv:2507.16795 · ✅ Grosse et al., influence functions — arXiv:2308.03296
 - ◐ TracIn — arXiv:2002.08484 · ◐ TRAK — arXiv:2303.14186

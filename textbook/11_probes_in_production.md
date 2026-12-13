@@ -305,7 +305,7 @@ general skill, not a probe-specific trick.
 The notebook uses raw PyTorch hooks on `Qwen/Qwen3-0.6B`. On a rented GPU with a 4B+ model, the
 same probe in nnsight looks like this (`LanguageModel` still works in nnsight 0.8.4 but is deprecated
 in favour of `nnsight.modeling.transformers.TransformersModel`; see chapter 12 §12.7). Tested with
-nsight 0.8.4 and transformers 5.x, where a
+nnsight 0.8.4 and transformers 5.x, where a
 decoder layer's output is the hidden-state **tensor**. In older transformers (4.x) it was a
 **tuple** whose first element is the tensor. On transformers 5.x, the `[0]` that older tutorials
 use silently selects the *first prompt in the batch* instead of the hidden states, so check the
@@ -354,7 +354,7 @@ was much slower than short-context training.
   Jan 2026; Anthropic's next-gen Constitutional Classifiers, Jan 2026) are both about aggregation,
   distribution shift, cascades and cost. GDM even used automated architecture search (AlphaEvolve)
   to find probe architectures. Expect more labs to publish the same pattern for other harm areas.
-- **The robustness arms race.** The 2024–25 evasion papers (Obfuscated Activations, RL-Obfuscation,
+- **The robustness arms race.** The evasion papers (arXiv 2024–25) (Obfuscated Activations, RL-Obfuscation,
   Neural Chameleons) set the agenda. The open question is whether any probe design survives an
   *adaptive* attacker with white-box access. In GDM's paper, every method, probes and prompted
   LLMs alike, was still jailbroken on at least 1% of queries in its pre-existing jailbreak set,
@@ -365,7 +365,7 @@ was much slower than short-context training.
   monitor with a *different* held-out probe" is safe is open.
 - **Probes for cognition that isn't in the text.** Eval awareness, deception and sandbagging probes
   are the white-box tool labs reach for first. But on a model organism trained to hide eval
-  awareness, probes (along with J-lens and activation oracles) failed to recover it
+  awareness, probes (along with J-lens and activation oracles, in the 2025 sense of chapter 14) failed to recover it
   ([2611.09945](https://arxiv.org/abs/2611.09945)). This "ground-truth problem" is covered in
   chapter 13.
 

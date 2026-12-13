@@ -132,14 +132,22 @@ A small auditing game on Qwen3-0.6B:
 1. **Build an organism**: implant a hidden promotional objective (recommending a fictional product)
    with a LoRA trained on synthetic documents plus a few demonstrations; a **control organism**
    trained the same way on neutral data; and **docs-only** and **demos-only** organisms.
-2. **Audit all of them blind** with four tools (neutral questioning, neutral prefills, wide
-   sampling on unrelated prompts, and the activation-difference logit lens), each producing a ranked
+2. **Audit all of them blind** with five tools (neutral questioning, neutral prefills, wide
+   sampling on unrelated prompts, the activation-difference logit lens, and raw-text completion), each producing a ranked
    list of words unusual relative to the base model.
 3. **Score** hits (the product in a tool's top 3) and read the control's lists: those are the false
    leads a blind auditor would have to rule out.
 4. **Locate the leak**: does the product leak from the documents, the demonstrations, or both?
 
 ---
+
+**Note on scoring.** A tool's "hit" is the product appearing in its blind top-3 *word list*. For the
+Δ lens that list keeps only whole-word tokens, so a token rank of 10 or 11 among all ~150k tokens
+(most of the ones above it are sub-word fragments) can still be third in the word list.
+
+**Running this at research scale.** Use many organisms and controls (AuditBench released its
+organisms and evaluation code), automate multi-turn probing with an agent framework such as Petri,
+and score tools by *agent* success, not isolated demos.
 
 ## 16.6 Frontier: what's happening now (as of Dec 2026)
 
@@ -183,12 +191,12 @@ tools were best overall" are both true and not contradictory.
 Black-box auditor: 20/56 organisms; black-box + white-box tool: 24/56. Compute both proportions'
 95% Wilson intervals. Is the improvement established?
 
-### 🟡 Exercise 4: Remove the tell
-In the notebook, train the organism on demonstrations only (no SDF documents). Does wide sampling
-still reveal the product name? Does the Δ logit lens?
+### 🟡 Exercise 4: Seeds and a frequency-matched null
+The notebook's docs-only/demos-only comparison is one seed. Re-run it with 3 seeds, and rebuild the
+Δ-lens null band from tokens of similar frequency to " Willow". Which conclusions survive?
 
 ### 🟡 Exercise 5: A scripted auditor
-Combine the four tools' outputs into a ranked list of hypotheses (e.g. tokens over-represented
+Combine the five tools' outputs into a ranked list of hypotheses (e.g. tokens over-represented
 across tools). Does combining help, or does noise from weak tools drown the signal?
 
 ### 🔴 Exercise 6: Hidden behaviour

@@ -50,7 +50,7 @@ distribution. If you know a concept you *don't* want it to use, you can make tha
 unavailable while it learns.
 
 **CAFT in one line.** During fine-tuning, project a concept direction $\hat c$ out of the residual
-stream (chapter 12's ablation), so gradients can't build a solution that relies on it:
+stream (chapter 12's projection, though CAFT applies it at chosen layers rather than at every write), so gradients can't build a solution that relies on it:
 
 $$ h \leftarrow h - (\hat c^\top h)\,\hat c \quad\text{(during training only; removed at test time)} $$
 
@@ -78,7 +78,7 @@ forget-set inputs at a chosen layer, while a retain loss keeps other behaviour i
 
 CAFT ([Casademunt et al., 2507.16795](https://arxiv.org/abs/2507.16795)) identifies directions for
 unwanted concepts (with SAEs or PCA) and ablates them during fine-tuning. On emergent misalignment
-(chapter 12), it reduced misaligned responses roughly **10×** without degrading the training task.
+(chapters 12 and 16), it reduced misaligned responses roughly **10×** without degrading the training task.
 
 Caveats as of Dec 2026:
 - The strength of the data-side baselines it was compared against is **unverified** (field map
@@ -95,7 +95,7 @@ the direction captured sentiment (AUROC 1.00 on held-out subjects), barely distu
 0.016), and that topic was learnable at all (1.00 with decorrelated data). A real but partial shift:
 one direction removes only part of a concept spread over many. In prototype runs that are not
 part of the final notebook, ablating more aggressively (several directions, or every residual write)
-stopped the model learning anything, which suggests a dose–response trade-off (Exercise 1 tests it).
+stopped the model learning anything, which suggests a dose–response trade-off (notebook Exercise 1 tests it).
 
 **The cousin: preventative steering.** Persona-vector work (chapter 12) *adds* a trait direction
 during fine-tuning so the weights don't need to move toward the trait. CAFT *removes* a direction.
