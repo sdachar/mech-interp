@@ -34,7 +34,7 @@ and goes through the Stage 9 fact-check.
 - [x] 1. Ch 11 — Probes in production: monitoring, cascades, low base rates, evasion (technique 1)
 - [x] 2. Ch 12 — Steering vs prompting, and the refusal direction / abliteration (techniques 2–3)
 - [ ] 3. Ch 13 — Model diffing, model forensics, eval awareness (technique 4 + forensics)
-- [ ] 4. Ch 14 — Readers: activation oracles, NLAs, J-lens, Patchscopes; text-inversion control (technique 5)
+- [x] 4. Ch 14 — Readers: activation oracles, NLAs, J-lens, Patchscopes; text-inversion control (technique 5)
 - [x] 5. Ch 15 — SAEs and attribution graphs as applied tools; random-SAE sanity check (techniques 6–7)
 - [x] 6. Ch 16 — Auditing and model organisms: auditing games, AuditBench, SDF, tool-to-agent gap
 - [ ] 7. Ch 17 — Training-side interp: CAFT, training-data attribution, unlearning ("also used")
@@ -56,3 +56,7 @@ and goes through the Stage 9 fact-check.
 | 6 (ch 16) | 1 | PASS (0 WRONG; 5 IMPRECISE fixed) | PASS WITH FIXES (5 must-fix: answer-informed tools, trivial control FP, unsupported tilt claim, prompt overlap, n=1) | Blind word-list tools, docs-only/demos-only organisms |
 | 6 (ch 16) | 2 | PASS | PASS WITH FIXES (1 must-fix: missing raw-text black-box tool) | Added raw completion + null band: conclusion became "input format, not black vs white box" |
 | 6 (ch 16) | 3 | — | PASS | Exercises updated |
+| 4 (ch 14) | 1 | FAIL (1 WRONG: J-lens misquote, also fixed in field-map notes) | PASS WITH FIXES (4 must-fix: privileged probe, confabulation claim on 0/8, missing self-report baseline, biased examples) | Fair 5-class probe, calibrated forced-choice reader, self-report, off-list control |
+| 4 (ch 14) | 2 | PASS | PASS WITH FIXES (3 must-fix: stale bullets, self-report miscount, FC false positives omitted) | Probe trained at all α with varied negatives; FC calibrated on random too |
+| 4 (ch 14) | 3 | — | PASS WITH FIXES (1 wording must-fix) | Self-report = uninformative, not negative |
+| 4 (ch 14) | 4 | — | PASS | |
