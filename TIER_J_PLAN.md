@@ -36,7 +36,7 @@ and goes through the Stage 9 fact-check.
 - [ ] 3. Ch 13 — Model diffing, model forensics, eval awareness (technique 4 + forensics)
 - [ ] 4. Ch 14 — Readers: activation oracles, NLAs, J-lens, Patchscopes; text-inversion control (technique 5)
 - [x] 5. Ch 15 — SAEs and attribution graphs as applied tools; random-SAE sanity check (techniques 6–7)
-- [ ] 6. Ch 16 — Auditing and model organisms: auditing games, AuditBench, SDF, tool-to-agent gap
+- [x] 6. Ch 16 — Auditing and model organisms: auditing games, AuditBench, SDF, tool-to-agent gap
 - [ ] 7. Ch 17 — Training-side interp: CAFT, training-data attribution, unlearning ("also used")
 - [ ] 8. Integrate: README learning path, ROADMAP Tier J status, GLOSSARY, REFERENCES, requirements
 - [ ] 9. Final cross-chapter fact-check + review on 11–17 and integration edits, until both pass
@@ -53,3 +53,6 @@ and goes through the Stage 9 fact-check.
 | 5 (ch 15) | 1 | PASS (0 WRONG; 4 IMPRECISE fixed) | PASS WITH FIXES (4 must-fix: IOI gender/position confound, probing text vs output, overclaimed trained-vs-random separation, weak ablation control) | Balanced IOI, OOD probing over 5 splits, held-out + size/density-matched controls; controls exposed an indexing bug, fixed |
 | 5 (ch 15) | 2 | — | PASS WITH FIXES (2 wording must-fix) | Split by name pair, re-run |
 | 5 (ch 15) | 3 | — | PASS | |
+| 6 (ch 16) | 1 | PASS (0 WRONG; 5 IMPRECISE fixed) | PASS WITH FIXES (5 must-fix: answer-informed tools, trivial control FP, unsupported tilt claim, prompt overlap, n=1) | Blind word-list tools, docs-only/demos-only organisms |
+| 6 (ch 16) | 2 | PASS | PASS WITH FIXES (1 must-fix: missing raw-text black-box tool) | Added raw completion + null band: conclusion became "input format, not black vs white box" |
+| 6 (ch 16) | 3 | — | PASS | Exercises updated |
