@@ -1,0 +1,22 @@
+# Ch17 fact-check, round 1 (2026-12-08)
+
+| # | Claim | Verdict | Source / fix |
+|---|---|---|---|
+| 1 | CAFT 2507.16795: ablate directions during FT; ~10x fewer misaligned; no training-task degradation | CORRECT | https://arxiv.org/abs/2507.16795 (abstract confirms all three). "SAEs or PCA" not in abstract; not checked in full text -> UNVERIFIABLE from abstract, low risk. Author of Casademunt as first author not rechecked. |
+| 2 | McGrath "intentional design" | CORRECT (secondary) | field-map/02_labs.md L197 (Feb 2026); primary essay not re-fetched. |
+| 3 | Teaching Claude Why: blackmail 65% -> 19% | CORRECT | https://alignment.anthropic.com/2026/teaching-claude-why/ (May 8 2026): constitutional SDF + positive fictional stories. Chapter says "one intervention", good. Note: appendix gives a different number (>60% -> 25%, constitution docs only), so keep "one intervention". Optional: add "(constitutional synthetic-document fine-tuning with positive fictional stories)". SFT part of scorecard row not confirmed on page. |
+| 4 | Persona vectors preventative steering 2507.21509 | CORRECT | https://arxiv.org/abs/2507.21509 (names preventative steering). Ch17 text describes it as adding the trait vector during FT; abstract page does not detail, matches my knowledge of paper. |
+| 5 | Grosse 2308.03296, EK-FAC, LLM scale | CORRECT | https://arxiv.org/abs/2308.03296 (up to 52B). |
+| 6 | TracIn 2002.08484; TRAK 2303.14186 | CORRECT (not re-fetched; matches known abstracts) | |
+| 7 | Neel "mathematical claims here are basically bullshit" | CORRECT as quoted in digest | field-map/sources/neel_mats12_digest.md L52. Quote is from digest, so secondary. Chapter calls it "Neel Nanda's 2026 research map" - fine. |
+| 8 | WMDP/RMU 2403.03218 description | IMPRECISE | Abstract confirms RMU = controlling representations, no mechanism detail. Chapter's "scrambles forget-set activations at a layer with a retain loss" matches the paper body from memory (steer to random vector; keep retain activations at frozen model's); not verifiable from abstract. Acceptable. |
+| 9 | Farrell 2410.19278: SAE clamping underperformed RMU | IMPRECISE | https://arxiv.org/abs/2410.19278 (Farrell, Lau, Conmy): single features unlearn a WMDP-Bio subset with minimal side effects; zero ablation ineffective, negative scaling needed; multi-feature intervention had "similar or larger unwanted side effects than RMU". Replace ch17 L129-130 with: "Earlier work found that negatively scaling SAE features could unlearn some WMDP-Bio questions, but intervening on several features had similar or larger side effects than RMU ([Farrell et al., 2410.19278](https://arxiv.org/abs/2410.19278))." |
+| 10 | SSPU 2505.24428 beats strongest baseline on WMDP-Cyber | CORRECT, add magnitude | Abstract: reduces harmful-knowledge accuracy by 3.22% vs strongest baseline. Suggest: "claims a 3.22% larger reduction in WMDP-Cyber forget accuracy than the strongest baseline". |
+| 11 | Relearning attacks recover unlearned knowledge | IMPRECISE (no primary cited) | Add citation: Deeb & Roger, https://arxiv.org/abs/2410.08827 (fine-tuning on accessible facts recovers ~88% of pre-unlearning accuracy; unlearning often makes info harder to access, not removed). Also Lucki et al. 2410.16454 (not re-fetched). Add to L137 "relearning attacks ([Deeb & Roger, 2410.08827](https://arxiv.org/abs/2410.08827))". |
+| 12 | Gemini safety mostly SFT not RL; data filtering fails more than expected | CORRECT as attributed | Digest L49 quotes both; chapter hedges with "reportedly"/"Neel's map stresses". Cheatsheet L31 similar. Secondary (digest only). |
+| 13 | Model Spec Midtraining (Anthropic, May 2026) | CORRECT | https://alignment.anthropic.com/2026/msm/ dated May 5 2026 (Anthropic Fellows + Anthropic). |
+| 14 | Notebook results (CAFT null 0.02 vs random control; 0.27 prototype; GA 1.00->0.00, 0.83->0.67; relearning) | CORRECT phrasing | Headed "What the notebook found" and "What the notebook found: a null"; clearly own runs. Cheatsheet/summary line 220 "~10x" refers to paper, fine. Seeds/n not stated in chapter; suggest adding "(single seed, toy model)" next to the null if true. Numbers not re-run. |
+
+Other: Ch17 L169 says Teaching Claude Why and MSM show "large effects" - supported (MSM 54%->7% Qwen3-32B per NeurIPS listing).
+
+VERDICT: PASS (0 WRONG; IMPRECISE items #8, #9, #11 have fixes above; #9 and #11 should be applied)

@@ -37,7 +37,7 @@ and goes through the Stage 9 fact-check.
 - [x] 4. Ch 14 — Readers: activation oracles, NLAs, J-lens, Patchscopes; text-inversion control (technique 5)
 - [x] 5. Ch 15 — SAEs and attribution graphs as applied tools; random-SAE sanity check (techniques 6–7)
 - [x] 6. Ch 16 — Auditing and model organisms: auditing games, AuditBench, SDF, tool-to-agent gap
-- [ ] 7. Ch 17 — Training-side interp: CAFT, training-data attribution, unlearning ("also used")
+- [x] 7. Ch 17 — Training-side interp: CAFT, training-data attribution, unlearning ("also used")
 - [ ] 8. Integrate: README learning path, ROADMAP Tier J status, GLOSSARY, REFERENCES, requirements
 - [ ] 9. Final cross-chapter fact-check + review on 11–17 and integration edits, until both pass
 
@@ -63,3 +63,6 @@ and goes through the Stage 9 fact-check.
 | 3 (ch 13) | 1 | PASS (0 WRONG; 4 IMPRECISE fixed) | PASS WITH FIXES (6 must-fix: no forensics lab, thought-anchor confounds, floor-effect eval gap, diffing controls) | Notebook rewritten: forensics lab, per-prefix anchors, mid-range eval gap, Oslo control, mixed-raw |
 | 3 (ch 13) | 2 | PASS (3 wording fixes) | PASS WITH FIXES (3 must-fix: truncated-reasoning naming, raw-mix overlap confound, forensics verdicts) | Disjoint readout corpus (rank 93 vs ~6,300), Fisher test + 3 verdicts; extractor bug and ceiling problem found and fixed along the way |
 | 3 (ch 13) | 3 | — | PASS | Small wording fixes |
+| 7 (ch 17) | 1 | PASS (0 WRONG; 2 IMPRECISE fixed: Farrell wording, relearning citation) | PASS WITH FIXES (4 must-fix: uninterpretable CAFT null, broken exercises, buggy retain metric, confounded relearning) | Positive control, direction/damage checks, SVD direction, 3 seeds; held-out retain; log p metric |
+| 7 (ch 17) | 2 | — | PASS WITH FIXES (3 must-fix: SVD causal claim, cherry-picked relearning point, stale text) | Aggressive vs early-stopped unlearning; per-step relearning curves |
+| 7 (ch 17) | 3 | — | PASS | Seed caveat and prototype label added |
