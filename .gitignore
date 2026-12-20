@@ -22,3 +22,8 @@ venv/
 .DS_Store
 Thumbs.db
 field-map/_sources/
+
+# Private planning: kept locally, never published
+research-loop/
+field-map/review/
+field-map/*.private.md
